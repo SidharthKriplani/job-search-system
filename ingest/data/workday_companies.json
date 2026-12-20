@@ -574,6 +574,11 @@
 "site": "Careers",
 "wd": "wd1"
 },
+"bcbst": {
+"count": 21,
+"site": "External",
+"wd": "wd1"
+},
 "bcf": {
 "count": 19,
 "site": "BCF_CAREER_SITE",
@@ -1524,6 +1529,16 @@
 "site": "CW_Careers",
 "wd": "wd1"
 },
+"cyrusone": {
+"count": 96,
+"site": "cyrusonecareerportal",
+"wd": "wd1"
+},
+"d1smfg": {
+"count": 13,
+"site": "DataOne_Careers",
+"wd": "wd1"
+},
 "dabella": {
 "count": 369,
 "site": "DaBella_Exteriors_Careers",
@@ -1993,6 +2008,11 @@
 "count": 469,
 "site": "Extendicare2023",
 "wd": "wd10"
+},
+"fabletics": {
+"count": 67,
+"site": "savagex",
+"wd": "wd1"
 },
 "factset": {
 "count": 56,
@@ -2994,6 +3014,11 @@
 "site": "searchLFN",
 "wd": "wd1"
 },
+"lifestylecommunities": {
+"count": 95,
+"site": "Lifestyle_Communities_Careers",
+"wd": "wd1"
+},
 "lighthouseelectric": {
 "count": 21,
 "site": "LEC_Careers",
@@ -3069,10 +3094,20 @@
 "site": "MAC_FOUND_EXT_CAREERS",
 "wd": "wd1"
 },
+"magnitudesoftware": {
+"count": 54,
+"site": "external",
+"wd": "wd1"
+},
 "marathonhealth": {
 "count": 543,
 "site": "Marathon-Health-Careers",
 "wd": "wd501"
+},
+"maricopa": {
+"count": 12,
+"site": "JB_External",
+"wd": "wd1"
 },
 "marinabaysands": {
 "count": 351,
@@ -3322,6 +3357,11 @@
 "msudenver": {
 "count": 118,
 "site": "MSUDenver",
+"wd": "wd1"
+},
+"muhlenberg": {
+"count": 11,
+"site": "MuhlenbergCareers",
 "wd": "wd1"
 },
 "multco": {
