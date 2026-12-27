@@ -314,6 +314,11 @@
 "site": "Applied",
 "wd": "wd501"
 },
+"aptive": {
+"count": 63,
+"site": "Aptive",
+"wd": "wd1"
+},
 "aptos": {
 "count": 4,
 "site": "Aptos",
@@ -327,6 +332,11 @@
 "archildrens": {
 "count": 244,
 "site": "External_Career_Site",
+"wd": "wd1"
+},
+"archwellessentials": {
+"count": 3,
+"site": "brightcovercareers",
 "wd": "wd1"
 },
 "arcticwolf": {
@@ -544,9 +554,19 @@
 "site": "Careers",
 "wd": "wd108"
 },
+"barings": {
+"count": 51,
+"site": "Barings",
+"wd": "wd1"
+},
 "barnard": {
 "count": 26,
 "site": "Faculty",
+"wd": "wd1"
+},
+"barr": {
+"count": 118,
+"site": "BarrCareers",
 "wd": "wd1"
 },
 "barrywehmiller": {
@@ -1319,6 +1339,11 @@
 "site": "Careers",
 "wd": "wd1"
 },
+"collin": {
+"count": 66,
+"site": "ExternalFacultyCareerSite",
+"wd": "wd1"
+},
 "columbiasportswearcompany": {
 "count": 315,
 "site": "CSC_Careers",
@@ -1337,6 +1362,11 @@
 "comfortsystemsusa": {
 "count": 192,
 "site": "corpcareers",
+"wd": "wd1"
+},
+"commercebank": {
+"count": 151,
+"site": "CommerceJobs",
 "wd": "wd1"
 },
 "communicarehealth": {
@@ -1369,6 +1399,11 @@
 "site": "ztsystemscareers",
 "wd": "wd1"
 },
+"connexuscu": {
+"count": 5,
+"site": "ConnexusCareers",
+"wd": "wd1"
+},
 "conocophillips": {
 "count": 42,
 "site": "external",
@@ -1397,6 +1432,11 @@
 "cooley": {
 "count": 86,
 "site": "Cooley_US_LLP",
+"wd": "wd1"
+},
+"coorstek": {
+"count": 92,
+"site": "CoorsTekCareers",
 "wd": "wd1"
 },
 "corebridgefinancial": {
@@ -1463,6 +1503,11 @@
 "count": 302,
 "site": "Careers",
 "wd": "wd5"
+},
+"crateandbarrel": {
+"count": 414,
+"site": "CBH",
+"wd": "wd1"
 },
 "creationtech": {
 "count": 43,
